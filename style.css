@@ -1,0 +1,147 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, #25205a, #080b19 65%);
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.game-wrapper {
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: clamp(35px, 8vw, 55px);
+  letter-spacing: 5px;
+  color: #fff;
+  text-shadow: 0 0 15px #7b61ff;
+}
+
+header h1 span {
+  color: #00eaff;
+}
+
+header p {
+  margin-top: 10px;
+  color: #a9b5d6;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  margin-top: 20px;
+  background: #151a35;
+  border: 1px solid #363b75;
+  border-radius: 12px 12px 0 0;
+  color: #9eafff;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.hud strong {
+  color: #00eaff;
+  font-size: 20px;
+  margin-left: 7px;
+}
+
+.game-container {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  max-height: 65vh;
+  min-height: 360px;
+  overflow: hidden;
+  background: #080d20;
+  border: 1px solid #383d78;
+  border-top: none;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 8, 25, 0.78);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.overlay h2 {
+  color: #00eaff;
+  font-size: clamp(23px, 5vw, 32px);
+  text-shadow: 0 0 15px #00eaff;
+  margin-bottom: 12px;
+}
+
+.overlay p {
+  color: #c0c9e8;
+  margin-bottom: 22px;
+}
+
+button {
+  border: 1px solid #00eaff;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #6045db, #087fae);
+  color: white;
+  padding: 13px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 18px;
+}
+
+.controls button {
+  width: 85px;
+  height: 55px;
+  font-size: 24px;
+}
+
+.instructions {
+  margin-top: 17px;
+  color: #9ba8cf;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 480px) {
+  .game-container {
+    height: 440px;
+  }
+}
+
+@media (max-height: 650px) {
+  body {
+    align-items: flex-start;
+  }
+}
