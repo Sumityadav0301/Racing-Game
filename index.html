@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEON RUSH | 3D Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrapper">
+    <header>
+      <h1>NEON <span>RUSH</span></h1>
+      <p>Escape the obstacles. Beat your high score.</p>
+    </header>
+
+    <div class="hud">
+      <div> SCORE <strong id="score">0</strong></div>
+      <div> BEST <strong id="best">0</strong></div>
+    </div>
+
+    <div class="game-container">
+      <canvas id="gameCanvas"></canvas>
+
+      <div class="overlay" id="overlay">
+        <h2 id="message">READY TO RUSH?</h2>
+        <p id="description">Dodge the neon blocks and survive!</p>
+        <button id="startBtn">START GAME</button>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="leftBtn" aria-label="Move left">◀</button>
+      <button id="rightBtn" aria-label="Move right">▶</button>
+    </div>
+
+    <p class="instructions">
+      Use ← → arrow keys or buttons to move.
+      On mobile, swipe left or right.
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
